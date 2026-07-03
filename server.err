@@ -1,0 +1,23 @@
+2026-07-01 01:09:45,756 [INFO] Chargement du modèle InsightFace...
+2026-07-01 01:10:11,207 [INFO] Modèle chargé.
+C:\Users\LE STATE\Desktop\python-server\server.py:62: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  mqtt_client = mqtt.Client()
+2026-07-01 01:10:11,274 [INFO] Démarrage du serveur Python AccèsFace...
+2026-07-01 01:10:12,037 [INFO] 1 visage(s) chargé(s) depuis Laravel.
+2026-07-01 01:10:12,100 [INFO] Serveur Flask démarré sur http://0.0.0.0:5000
+2026-07-01 01:10:12,101 [INFO] MQTT connecté à 10.24.76.48:1883
+2026-07-01 01:10:12,183 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.24.76.48:5000
+2026-07-01 01:10:12,192 [INFO] [33mPress CTRL+C to quit[0m
+2026-07-01 01:10:12,910 [INFO] 1 visage(s) chargé(s) depuis Laravel.
+2026-07-01 01:10:43,566 [INFO] 1 visage(s) chargé(s) depuis Laravel.
+2026-07-01 01:11:18,862 [ERROR] Impossible de charger les visages : HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=5)
+2026-07-01 01:11:49,843 [INFO] 1 visage(s) chargé(s) depuis Laravel.
+2026-07-01 01:12:20,817 [INFO] 1 visage(s) chargé(s) depuis Laravel.
+2026-07-01 01:12:55,840 [ERROR] Impossible de charger les visages : HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=5)
+2026-07-01 01:13:32,737 [ERROR] Impossible de charger les visages : HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out.
+2026-07-01 01:14:07,874 [ERROR] Impossible de charger les visages : HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=5)
+2026-07-01 01:14:38,697 [INFO] 1 visage(s) chargé(s) depuis Laravel.
+2026-07-01 01:15:09,307 [INFO] 1 visage(s) chargé(s) depuis Laravel.
